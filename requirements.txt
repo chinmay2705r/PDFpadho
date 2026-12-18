@@ -1,0 +1,10 @@
+streamlit
+pypdf
+cryptography
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+numpy
+anthropic
+python-dotenv
+pytest

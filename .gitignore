@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+faiss_index/
+.pytest_cache/
+.streamlit/secrets.toml
+uploaded_pdfs/
