@@ -1,8 +1,4 @@
-import os
-
-from dotenv import load_dotenv
-
-load_dotenv()
+from __future__ import annotations
 
 # Maximum number of characters in each text chunk
 CHUNK_SIZE = 1000
@@ -19,15 +15,5 @@ EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 # Folder path where the local FAISS vector index is saved
 INDEX_DIR = "faiss_index"
 
-# Name of the Claude model used to answer questions (can be overridden in .env)
-CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
-
-# Maximum number of tokens allowed in Claude's answer
-MAX_ANSWER_TOKENS = 1000
-
-
-def get_api_key() -> str | None:
-    api_key = os.getenv("ANTHROPIC_API_KEY")
-    if api_key and api_key != "your_key_here":
-        return api_key
-    return None
+# Passages with a similarity score below this are treated as "not found"
+MIN_SCORE = 0.30
