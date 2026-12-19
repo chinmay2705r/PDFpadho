@@ -151,4 +151,4 @@ def test_app_starts_without_error() -> None:
     at = AppTest.from_file(str(APP_PATH), default_timeout=15).run()
 
     assert not at.exception
-    assert any(title.value == "pdfpadho" for title in at.title)
+    assert any(title.value == "PDFpadho" for title in at.title)

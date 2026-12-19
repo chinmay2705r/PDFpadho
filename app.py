@@ -16,9 +16,9 @@ from src.qa import (
 from src.ui_helpers import IndexSummary, build_index, group_results_by_page
 from src.vector_db import VectorDB, VectorDBError
 
-st.set_page_config(page_title="pdfpadho", page_icon="📚")
+st.set_page_config(page_title="PDFpadho", page_icon="📚")
 
-st.title("pdfpadho")
+st.title("PDFpadho")
 st.caption(
     "Textbook Q&A Assistant. "
     "Search your own PDFs and see exactly which page the answer is on. "
